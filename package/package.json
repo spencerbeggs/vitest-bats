@@ -37,13 +37,13 @@
 		"minimatch": "^11.0.9"
 	},
 	"devDependencies": {
-		"@types/node": "catalog:effected:build",
-		"tsx": "catalog:effected:build",
-		"typescript": "catalog:effected:build",
-		"vite": "catalog:docs"
+		"@types/node": "catalog:effected",
+		"tsx": "catalog:effected",
+		"typescript": "catalog:effected",
+		"vite": "catalog:vitest"
 	},
 	"peerDependencies": {
-		"vitest": "catalog:test:peers"
+		"vitest": "catalog:vitest:peers"
 	},
 	"peerDependenciesMeta": {
 		"vitest": {

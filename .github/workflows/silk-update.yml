@@ -53,10 +53,10 @@ jobs:
           config-dependencies: |
             @savvy-web/pnpm-plugin-silk
             @effected/pnpm-plugin-effected
+            @vitest-agent/pnpm-plugin-vitest-agent
+            @tsdoctor/pnpm-plugin-tsdoctor
+            @okfit/pnpm-plugin-okfit
           dependencies: |
-            @savvy-web/*
-            @effected/*
-            @okfit/*
             @standard-schema/spec
             ajv
             ajv-formats
