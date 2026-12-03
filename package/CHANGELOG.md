@@ -1,5 +1,13 @@
 # vitest-bats
 
+## 0.0.10
+
+### Dependencies
+
+| Dependency | Type | Action | From | To |
+| --- | --- | --- | --- | --- |
+| minimatch | dependency | updated | ^11.0.9 | ^11.0.10 |
+
 ## 0.0.9
 
 ### Dependencies
