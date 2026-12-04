@@ -1,3 +1,6 @@
+/**
+ * @module-tag int
+ */
 import { describe, expect, test } from "vitest";
 // biome-ignore lint/correctness/useImportExtensions: .sh imports are handled by BatsPlugin's Vite transform
 import gitScript from "../../scripts/uses-git.sh";

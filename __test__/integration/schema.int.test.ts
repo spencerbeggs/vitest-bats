@@ -1,3 +1,6 @@
+/**
+ * @module-tag int
+ */
 import { describe, expect, test } from "vitest";
 // biome-ignore lint/correctness/useImportExtensions: .sh imports are handled by BatsPlugin's Vite transform
 import hook from "../../scripts/hook.sh";
