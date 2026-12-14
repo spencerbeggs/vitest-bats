@@ -1,5 +1,21 @@
 # vitest-bats
 
+## 0.0.13
+
+### Dependencies
+
+| Dependency | Type | Action | From | To |
+| --- | --- | --- | --- | --- |
+| minimatch | dependency | updated | ^11.0.12 | ^11.0.13 |
+
+[#239][#239]
+
+### Thanks
+
+Thanks to [@spencerbeggs](https://github.com/apps/spencerbeggs) for their contributions!
+
+[#239]: https://github.com/spencerbeggs/vitest-bats/pull/239
+
 ## 0.0.12
 
 ### Dependencies
