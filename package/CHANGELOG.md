@@ -1,5 +1,22 @@
 # vitest-bats
 
+## 0.0.14
+
+### Dependencies
+
+| Dependency | Type | Action | From | To |
+| --- | --- | --- | --- | --- |
+| fast-xml-parser | dependency | updated | ^5.12.1 | ^5.12.2 |
+| minimatch | dependency | updated | ^11.0.13 | ^11.0.27 |
+
+[#244][#244]
+
+### Thanks
+
+Thanks to [@spencerbeggs](https://github.com/apps/spencerbeggs) for their contributions!
+
+[#244]: https://github.com/spencerbeggs/vitest-bats/pull/244
+
 ## 0.0.13
 
 ### Dependencies
